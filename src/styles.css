@@ -6,6 +6,16 @@
   align-items: flex-start;
 }
 
+/* Keeps narrow and empty columns usable as drop targets. */
+:where(.cards-on-a-board__column) {
+  min-height: 60px;
+}
+
+/* Not on the column: as a flex item, it could then shrink below its content. */
+:where(.cards-on-a-board__cards) {
+  min-width: 120px;
+}
+
 :where(.cards-on-a-board__card-placeholder) {
   /* set by the component to the height of the dragged card */
   height: var(--cards-on-a-board-card-height);

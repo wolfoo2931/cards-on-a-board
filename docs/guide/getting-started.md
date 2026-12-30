@@ -16,8 +16,9 @@ import 'cards-on-a-board/styles.css';
 ```
 
 Import it once, anywhere in your application. It puts the columns next to each
-other and makes the drop markers visible. It does not style your columns and
-cards.
+other, makes the drop markers visible and gives columns a
+[minimum size](/guide/styling#minimum-size), so that cards can be dropped on
+narrow and empty ones. Apart from that, it does not style your columns and cards.
 
 ## Render a board
 

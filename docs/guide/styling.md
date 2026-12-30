@@ -51,6 +51,28 @@ The gap between columns is 32 pixels. Change it with a class on the board:
 There is no gap between cards. Give your cards a margin, and give the placeholder
 the same one, so that the cards do not jump.
 
+## Minimum size
+
+Columns are at least 60 pixels tall and their lists of cards at least 120 pixels
+wide, so that cards can be dropped on narrow and empty columns. To change this,
+set your own values:
+
+```css
+.my-board .cards-on-a-board__column {
+  min-height: 200px;
+}
+
+.my-board .cards-on-a-board__cards {
+  min-width: 200px;
+}
+```
+
+Columns which are meant to be narrower than 120 pixels, such as collapsed ones,
+need `min-width: 0` on `.cards-on-a-board__cards`.
+
+Do not set `min-width` on `.cards-on-a-board__column`. Columns could then shrink
+below the width of their content when the board is too narrow.
+
 ## While dragging
 
 What follows the pointer is a copy of the card or column. It is rendered next to

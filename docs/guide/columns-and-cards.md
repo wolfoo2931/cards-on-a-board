@@ -46,7 +46,8 @@ Extra fields are kept when something is moved, on the board itself too.
 it wherever you like.
 
 A card can be dropped anywhere on the column, not only on the list of cards.
-Empty columns therefore need some height; a title is usually enough.
+Empty columns therefore need some size. `styles.css` gives them a
+[minimum](/guide/styling#minimum-size), which you can change.
 
 ## Rendering a card
 
