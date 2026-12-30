@@ -1,0 +1,27 @@
+/* :where() keeps the specificity at zero, so any class of yours wins. */
+
+:where(.cards-on-a-board) {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+:where(.cards-on-a-board__card-placeholder) {
+  /* set by the component to the height of the dragged card */
+  height: var(--cards-on-a-board-card-height);
+  border-radius: 8px;
+  background-color: rgb(128 128 128 / 30%);
+}
+
+:where(.cards-on-a-board__column-placeholder) {
+  align-self: stretch;
+  flex: none;
+  width: 4px;
+  min-height: 10px;
+  border-radius: 2px;
+  background-color: rgb(128 128 128 / 60%);
+}
+
+:where(.cards-on-a-board__overlay) {
+  cursor: grabbing;
+}

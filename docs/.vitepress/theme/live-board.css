@@ -1,0 +1,88 @@
+/* The frame around the live demos. The look of the boards is in demos/demo.css. */
+
+.live-board {
+  --demo-canvas: #f1f3f6;
+  --demo-dot: #d5dae1;
+
+  margin: 1.75rem 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.dark .live-board {
+  --demo-canvas: #0e1013;
+  --demo-dot: #272b32;
+}
+
+.live-board__stage {
+  padding: 1.25rem;
+  background: var(--vp-c-bg-soft);
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.live-board__canvas {
+  position: relative;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background-color: var(--demo-canvas);
+  background-image: radial-gradient(circle at 1px 1px, var(--demo-dot) 1px, transparent 0);
+  background-size: 14px 14px;
+}
+
+.live-board__host {
+  min-height: 14rem;
+  padding: 2.75rem 1.25rem 1.25rem;
+  overflow-x: auto;
+}
+
+.live-board__canvas-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0.25rem 0.6rem;
+  border-right: 1px solid var(--vp-c-divider);
+  border-bottom: 1px solid var(--vp-c-divider);
+  border-radius: 10px 0 8px 0;
+  background: var(--vp-c-bg-soft);
+}
+
+.live-board__canvas-label,
+.live-board__label {
+  color: var(--vp-c-text-2);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.live-board .live-board__label {
+  margin: 1.25rem 0 0.4rem;
+}
+
+.live-board__data {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.live-board .live-board__error {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  background: var(--vp-c-danger-soft);
+  color: var(--vp-c-danger-1);
+  font-size: 0.85rem;
+}
+
+.live-board__code > div[class*='language-'] {
+  margin: 0;
+  border-radius: 0;
+}
