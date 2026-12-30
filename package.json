@@ -42,6 +42,7 @@
     "react": "^18.0.0 || ^19.0.0"
   },
   "devDependencies": {
+    "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "react": "^19.3.1",
@@ -50,5 +51,15 @@
     "vite": "^7.0.0",
     "vitepress": "^1.6.4",
     "vitest": "^4.1.10"
+  },
+  "license": "MIT",
+  "author": "Oliver Wolf",
+  "homepage": "https://wolfoo2931.github.io/cards-on-a-board/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wolfoo2931/cards-on-a-board.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wolfoo2931/cards-on-a-board/issues"
   }
 }
